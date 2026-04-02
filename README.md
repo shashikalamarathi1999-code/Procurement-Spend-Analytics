@@ -23,13 +23,13 @@ This project answers 5 critical procurement questions:
 5. Which cities concentrate our supplier risk?
 
 ## Key Findings
- # | Insight | Finding |
-|---|---|---|
-| 1 | Category concentration | Top 14 categories = 74% of total spend |
-| 2 | Vendor fragmentation | 3,090 vendors · Top 10 = only 13% of spend |
-| 3 | Tail spend problem | Avg order value ranges R$3.50 to R$6,729 |
-| 4 | Seasonality + growth | Q4 peak · Clear year-on-year upward trend |
-| 5 | Geographic concentration | São Paulo = 19.89% across 613 cities |
+ #  Insight - Finding 
+
+ 1. Category concentration - Top 14 categories = 74% of total spend 
+ 2. Vendor fragmentation - 3,090 vendors · Top 10 = only 13% of spend 
+ 3. Tail spend problem - Avg order value ranges R$3.50 to R$6,729 
+ 4. Seasonality + growth - Q4 peak · Clear year-on-year upward trend 
+ 5. Geographic concentration - São Paulo = 19.89% across 613 cities 
 
 ## Savings Opportunity Identified
 **R$ 1.67M** consolidation saving identified by eliminating 
